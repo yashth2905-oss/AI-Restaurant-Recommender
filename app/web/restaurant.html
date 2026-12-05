@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8eee4">
+  <title>Restaurant profile | Crave &amp; Co.</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/ui.js" defer></script>
+  <script src="/assets/restaurant.js" defer></script>
+</head>
+<body>
+  <main class="wrap profile-page">
+    <nav aria-label="Restaurant navigation">
+      <a class="profile-link" href="/#find-restaurant">Back to restaurant search</a>
+    </nav>
+    <p id="profile-status" class="status" role="status">Loading branch profile…</p>
+    <article id="branch-profile" hidden>
+      <header class="profile-header">
+        <p id="profile-locality" class="meta"></p>
+        <h1 id="profile-title"></h1>
+        <p id="profile-address"></p>
+        <div id="profile-actions" class="profile-actions"></div>
+        <div id="profile-notices"></div>
+      </header>
+      <div id="profile-sections"></div>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,462 @@
+{
+  "info": {
+    "name": "AI Food Spot Recommender",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8001"
+    },
+    {
+      "key": "reviewer_key",
+      "value": ""
+    },
+    {
+      "key": "submission_id",
+      "value": ""
+    },
+    {
+      "key": "lead_city",
+      "value": "Pune"
+    },
+    {
+      "key": "lead_venue",
+      "value": ""
+    },
+    {
+      "key": "lead_dish",
+      "value": "Pav Bhaji"
+    },
+    {
+      "key": "lead_source_url",
+      "value": ""
+    },
+    {
+      "key": "review_note",
+      "value": ""
+    },
+    {
+      "key": "swiggy_access_token",
+      "value": ""
+    },
+    {
+      "key": "swiggy_venue",
+      "value": ""
+    },
+    {
+      "key": "swiggy_latitude",
+      "value": ""
+    },
+    {
+      "key": "swiggy_longitude",
+      "value": ""
+    },
+    {
+      "key": "swiggy_restaurant_id",
+      "value": ""
+    },
+    {
+      "key": "swiggy_dish",
+      "value": "Pav Bhaji"
+    },
+    {
+      "key": "branch_profile_id",
+      "value": "branch:indian-accent-nmacc"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/health"
+      }
+    },
+    {
+      "name": "List cities",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/cities"
+      }
+    },
+    {
+      "name": "List Pune dishes",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/food-items?city=Pune"
+      }
+    },
+    {
+      "name": "Recommend by city and dish",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/recommendations",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"city\": \"Pune\",\n  \"dish\": \"Pav Bhaji\",\n  \"limit\": 3\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Recommend from natural language",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/recommendations?discover_web=true",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"Find places for pav bhaji in Pune\",\n  \"limit\": 3\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Submit new spot",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));",
+              "if (pm.response.code === 201) pm.collectionVariables.set('submission_id', pm.response.json().id);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/submissions",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"city\": \"{{lead_city}}\",\n  \"venue\": \"{{lead_venue}}\",\n  \"dish\": \"{{lead_dish}}\",\n  \"source_url\": \"{{lead_source_url}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "List pending submissions",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-Reviewer-Key",
+            "value": "{{reviewer_key}}"
+          }
+        ],
+        "url": "{{base_url}}/admin/submissions?status=pending"
+      }
+    },
+    {
+      "name": "Approve submission",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Reviewer-Key",
+            "value": "{{reviewer_key}}"
+          }
+        ],
+        "url": "{{base_url}}/admin/submissions/{{submission_id}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"approved\",\n  \"note\": \"{{review_note}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Find approved spot",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test('Approved venue appears', () => {",
+              "  const name = pm.variables.get('lead_venue');",
+              "  pm.expect(pm.response.json().recommendations.some(venue => venue.name.toLowerCase() === name.toLowerCase())).to.be.true;",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/recommendations",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"city\": \"{{lead_city}}\",\n  \"dish\": \"{{lead_dish}}\",\n  \"limit\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Optional Swiggy menu checks",
+      "item": [
+        {
+          "name": "Find Swiggy outlets",
+          "request": {
+            "method": "POST",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{swiggy_access_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/swiggy/outlets",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"venue\": \"{{swiggy_venue}}\",\n  \"latitude\": {{swiggy_latitude}},\n  \"longitude\": {{swiggy_longitude}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Check selected Swiggy outlet menu",
+          "request": {
+            "method": "POST",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{swiggy_access_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{base_url}}/swiggy/menu-check",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"restaurant_id\": \"{{swiggy_restaurant_id}}\",\n  \"dish\": \"{{swiggy_dish}}\",\n  \"latitude\": {{swiggy_latitude}},\n  \"longitude\": {{swiggy_longitude}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Restaurant profiles and evidence",
+      "item": [
+        {
+          "name": "Find Indian Accent in Mumbai",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/restaurants/search?name=Indian%20Accent&locality=Mumbai"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+                  "const match = pm.response.json().restaurants.find(row => row.id === 'branch:indian-accent-nmacc');",
+                  "pm.test(\"Reviewed Mumbai branch returned\", () => pm.expect(match).to.exist);",
+                  "if (match) pm.collectionVariables.set('branch_profile_id', match.id);"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Open selected branch profile",
+          "request": {
+            "method": "GET",
+            "url": "{{base_url}}/restaurants/profile/{{branch_profile_id}}"
+          }
+        },
+        {
+          "name": "Find documented vegetarian options for two",
+          "request": {
+            "method": "POST",
+            "header": [{"key": "Content-Type", "value": "application/json"}],
+            "url": "{{base_url}}/restaurants/recommendations",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"locality\": \"Lodhi Road\",\n  \"dish\": \"Dal Sultani\",\n  \"diet\": \"vegetarian\",\n  \"budget_for_two_inr\": 9000,\n  \"occasion\": \"quick_lunch\"\n}",
+              "options": {"raw": {"language": "json"}}
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

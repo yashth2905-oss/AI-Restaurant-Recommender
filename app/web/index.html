@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#24140f">
+  <title>Crave &amp; Co. — Restaurant Recommender</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/ui.js" defer></script>
+  <script src="/assets/search.js" defer></script>
+  <script src="/assets/branch-search.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <a class="brand" href="/" aria-label="Crave and Co. home"><span class="brand-mark" aria-hidden="true">✦</span> Crave &amp; Co.</a>
+      <div class="hero-copy">
+        <h1>Good food.<br><em>Good mood.</em></h1>
+        <p>Find a place for whatever you’re craving.</p>
+        <a class="hero-link" href="#find-restaurant">Find a specific restaurant</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="search-card" aria-labelledby="search-heading">
+      <h2 id="search-heading">Find your next bite</h2>
+      <form id="ask-form" class="ask-form">
+        <label for="question">Ask for food spots</label>
+        <label><input type="checkbox" id="group-mode"> Group dining</label>
+        <div class="ask-fields">
+          <input id="question" name="question" type="search" placeholder="Find kebabs in Srinagar that are open now" maxlength="500" required>
+          <button class="primary" id="ask-button" type="submit">Search</button>
+        </div>
+      </form>
+      <form id="search-form">
+        <div class="fields">
+          <div>
+            <label for="dish">What do you want to eat?</label>
+            <input id="dish" name="dish" list="dishes" placeholder="Try biryani or Surprise me" maxlength="150" required>
+            <datalist id="dishes"><option value="Surprise me"></option></datalist>
+          </div>
+          <div>
+            <label for="city">Which city or town?</label>
+            <input id="city" name="city" list="cities" placeholder="Type or choose a city or town" maxlength="150" required>
+            <datalist id="cities"></datalist>
+          </div>
+        </div>
+        <fieldset>
+          <legend>What are you in the mood for?</legend>
+          <div class="mood-options">
+            <label><input type="radio" name="mood" value="any" checked><span>Any mood</span></label>
+            <label><input type="radio" name="mood" value="comfort"><span>Comfort food</span></label>
+            <label><input type="radio" name="mood" value="quick"><span>Quick bite</span></label>
+            <label><input type="radio" name="mood" value="adventurous"><span>Try something new</span></label>
+            <label><input type="radio" name="mood" value="special"><span>Something special</span></label>
+          </div>
+          <p class="hint">Choose “Surprise me” to get a dish suggestion based on your mood.</p>
+        </fieldset>
+        <button class="primary" id="search-button" type="submit">Find food spots</button>
+      </form>
+      <p id="form-status" role="status" hidden></p>
+    </section>
+    <section id="results" aria-labelledby="results-title" hidden>
+      <h2 id="results-title" tabindex="-1">Food spots</h2>
+      <div id="search-interpretation" class="search-interpretation" hidden>
+        <p id="applied-filters"></p>
+        <button type="button" id="edit-question">Edit question</button>
+      </div>
+      <p id="results-status" role="status"></p>
+      <div id="results-list" class="results-list"></div>
+    </section>
+    <section id="find-restaurant" class="feature-card" aria-labelledby="restaurant-search-heading">
+      <h2 id="restaurant-search-heading">Find a restaurant</h2>
+      <form id="branch-search-form">
+        <div class="fields">
+          <label>Restaurant name
+            <input name="name" placeholder="Try Indian Accent" maxlength="150" required>
+          </label>
+          <label>Locality or city
+            <input name="locality" placeholder="Try Mumbai or Bandra Kurla Complex" maxlength="150" required>
+          </label>
+        </div>
+        <button class="primary form-action" type="submit">Find branches</button>
+      </form>
+      <p class="status" id="branch-search-status" role="status" hidden></p>
+      <div class="results-list" id="branch-search-results"></div>
+    </section>
+  </main>
+</body>
+</html>

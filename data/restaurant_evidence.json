@@ -1,0 +1,955 @@
+{
+  "branches": [
+    {
+      "id": "indian-accent-the-lodhi",
+      "name": "Indian Accent",
+      "city": "New Delhi",
+      "identity_source": "official",
+      "google_place_id": "ChIJd-3rnjD9DDkRJixh51I7E_0",
+      "sources": {
+        "official": {
+          "name": "Indian Accent New Delhi",
+          "url": "https://www.indianaccent.com/newdelhi",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "reservations": {
+          "name": "Indian Accent New Delhi reservations",
+          "url": "https://www.indianaccent.com/newdelhi/iad-reservations",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "menu": {
+          "name": "Indian Accent New Delhi four-course menu",
+          "url": "https://bbc2f725-262a-4450-a35e-7b1911e204f8.usrfiles.com/ugd/bbc2f7_f13b22ce0a8b43e2a8833fab3a2e2ba3.pdf",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "move": {
+          "name": "Condé Nast Traveller on the move to The Lodhi",
+          "url": "https://www.cntraveller.in/story/indias-best-restaurant-move/",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "published_on": "2017-08-29",
+          "independent_group": "Condé Nast Traveller India"
+        },
+        "cnt": {
+          "name": "Condé Nast Traveller Delhi restaurant coverage",
+          "url": "https://www.cntraveller.in/story/the-best-restaurants-in-delhi-ncr-2025-top-restaurant-awards/",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "published_on": "2025-09-30",
+          "independent_group": "Condé Nast Traveller India"
+        },
+        "hayler": {
+          "name": "Andy Hayler’s review of The Lodhi branch",
+          "url": "https://www.andyhayler.com/restaurant/indian-accent/25-11-2017",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "published_on": "2017-11-25",
+          "independent_group": "Andy Hayler"
+        }
+      },
+      "facts": {
+        "locality": [
+          {
+            "value": "Lodhi Road, New Delhi",
+            "source": "official"
+          }
+        ],
+        "landmark": [
+          {
+            "value": "The Lodhi hotel",
+            "source": "official"
+          }
+        ],
+        "address": [
+          {
+            "value": "The Lodhi, Lodhi Road, New Delhi 110003",
+            "source": "official"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+91 98711 17968 / +91 11 6617 5151",
+            "source": "official"
+          }
+        ],
+        "reservation": [
+          {
+            "value": "Phone or email reservations at reservations.del@indianaccent.com",
+            "source": "reservations"
+          }
+        ],
+        "cuisine": [
+          {
+            "value": "Modern Indian",
+            "source": "official"
+          }
+        ],
+        "seating": [
+          {
+            "value": "Three private dining spaces for groups of 10–40",
+            "source": "official"
+          }
+        ],
+        "hours": [
+          {
+            "source": "reservations",
+            "value": "Daily lunch noon–2:30 PM. Dinner seatings begin at 6:45 or 7 PM, then at 9:45 PM. Final orders by 10:30 PM.",
+            "intervals": [
+              [
+                0,
+                "12:00",
+                "14:30"
+              ],
+              [
+                0,
+                "18:45",
+                "21:00"
+              ],
+              [
+                0,
+                "21:45",
+                "00:00"
+              ],
+              [
+                1,
+                "12:00",
+                "14:30"
+              ],
+              [
+                1,
+                "18:45",
+                "21:00"
+              ],
+              [
+                1,
+                "21:45",
+                "00:00"
+              ],
+              [
+                2,
+                "12:00",
+                "14:30"
+              ],
+              [
+                2,
+                "18:45",
+                "21:00"
+              ],
+              [
+                2,
+                "21:45",
+                "00:00"
+              ],
+              [
+                3,
+                "12:00",
+                "14:30"
+              ],
+              [
+                3,
+                "18:45",
+                "21:00"
+              ],
+              [
+                3,
+                "21:45",
+                "00:00"
+              ],
+              [
+                4,
+                "12:00",
+                "14:30"
+              ],
+              [
+                4,
+                "18:45",
+                "21:00"
+              ],
+              [
+                4,
+                "21:45",
+                "00:00"
+              ],
+              [
+                5,
+                "12:00",
+                "14:30"
+              ],
+              [
+                5,
+                "18:45",
+                "21:00"
+              ],
+              [
+                5,
+                "21:45",
+                "00:00"
+              ],
+              [
+                6,
+                "12:00",
+                "14:30"
+              ],
+              [
+                6,
+                "18:45",
+                "21:00"
+              ],
+              [
+                6,
+                "21:45",
+                "00:00"
+              ]
+            ]
+          }
+        ]
+      },
+      "price_for_two": {
+        "low_inr": 8000,
+        "high_inr": 8000,
+        "basis": "Two vegetarian four-course lite menus, before taxes and drinks.",
+        "source": "menu",
+        "dishes": [
+          "Dal Sultani"
+        ],
+        "diets": [
+          "vegetarian"
+        ]
+      },
+      "diets": {
+        "vegetarian": "menu",
+        "vegan": "official",
+        "gluten_free": "official"
+      },
+      "branch_opened": {
+        "year": 2017,
+        "source": "hayler"
+      },
+      "brand_founded": {
+        "year": 2009,
+        "source": "official"
+      },
+      "menu": [
+        {
+          "name": "Dal Sultani",
+          "description": "A lentil course served with raita and millet roti on the four-course menu.",
+          "source": "menu",
+          "house_specialty": false,
+          "diets": [
+            "vegetarian"
+          ]
+        },
+        {
+          "name": "Baked paneer",
+          "description": "Paneer with tamatar chaman and kale on the vegetarian menu.",
+          "source": "menu",
+          "house_specialty": false,
+          "diets": [
+            "vegetarian"
+          ]
+        }
+      ],
+      "experiences": [
+        {
+          "source": "cnt",
+          "observations": [
+            {
+              "topic": "food",
+              "theme": "Blue cheese naan",
+              "text": "The publication singles out the blue cheese filling as a defining example of the restaurant’s style.",
+              "positive": true,
+              "dish": "Blue cheese naan"
+            }
+          ]
+        },
+        {
+          "source": "hayler",
+          "observations": [
+            {
+              "topic": "food",
+              "theme": "Blue cheese naan",
+              "text": "This dining review describes a miniature blue cheese naan served at the start of the meal.",
+              "positive": true,
+              "dish": "Blue cheese naan"
+            }
+          ]
+        }
+      ],
+      "occasion_fit": [
+        {
+          "occasion": "group",
+          "text": "The restaurant has private rooms for groups of 10–40.",
+          "source": "official",
+          "trade_off": false
+        },
+        {
+          "occasion": "local_cuisine",
+          "text": "The tasting menu reinterprets regional Indian dishes.",
+          "source": "menu",
+          "trade_off": false
+        },
+        {
+          "occasion": "family",
+          "text": "The restaurant admits children aged 10 and above.",
+          "source": "reservations",
+          "trade_off": true
+        },
+        {
+          "occasion": "quick_lunch",
+          "text": "The restaurant uses set dining times and recommends reservations.",
+          "source": "reservations",
+          "trade_off": true
+        }
+      ]
+    },
+    {
+      "id": "indian-accent-nmacc",
+      "name": "Indian Accent",
+      "city": "Mumbai",
+      "identity_source": "official",
+      "google_place_id": "ChIJU61RfWDJ5zsReUDILMI8peo",
+      "sources": {
+        "official": {
+          "name": "Indian Accent Mumbai",
+          "url": "https://www.indianaccent.com/mumbai",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "reservations": {
+          "name": "Indian Accent Mumbai reservations",
+          "url": "https://www.indianaccent.com/mumbai/iam-reservations",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "cnt": {
+          "name": "Condé Nast Traveller Mumbai opening and dining review",
+          "url": "https://www.cntraveller.in/story/indian-accent-mumbai-bkc-menu-price-food/",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "published_on": "2023-08-11",
+          "independent_group": "Condé Nast Traveller India"
+        },
+        "open": {
+          "name": "Open magazine dining column",
+          "url": "https://openthemagazine.com/columns/a-cuisine-finds-its-voice",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "published_on": "2026-01-08",
+          "independent_group": "Open magazine"
+        },
+        "50best": {
+          "name": "50 Best Discovery Mumbai dining guide",
+          "url": "https://www.the50.com/discovery/Establishments/India/Mumbai/Indian-Accent.html",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "independent_group": "50 Best"
+        },
+        "brand": {
+          "name": "Indian Accent New Delhi brand history",
+          "url": "https://www.indianaccent.com/newdelhi",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "menu": {
+          "name": "Indian Accent Mumbai lite tasting menu",
+          "url": "https://bbc2f725-262a-4450-a35e-7b1911e204f8.usrfiles.com/ugd/bbc2f7_50f417f11e84480ca3b1d7c3a0a18eb0.pdf",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        }
+      },
+      "facts": {
+        "locality": [
+          {
+            "value": "Bandra Kurla Complex, Mumbai",
+            "source": "official"
+          }
+        ],
+        "landmark": [
+          {
+            "value": "Nita Mukesh Ambani Cultural Centre",
+            "source": "official"
+          }
+        ],
+        "address": [
+          {
+            "value": "Ground Floor, Nita Mukesh Ambani Cultural Centre, Jio World Centre, BKC, Mumbai 400098",
+            "source": "official"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+91 22 3525 1500",
+            "source": "official"
+          }
+        ],
+        "reservation": [
+          {
+            "value": "Phone or email reservations at reservations.mum@indianaccent.com",
+            "source": "reservations"
+          }
+        ],
+        "cuisine": [
+          {
+            "value": "Modern Indian",
+            "source": "official"
+          }
+        ],
+        "seating": [
+          {
+            "value": "Private dining rooms seating 10 and 18 guests",
+            "source": "official"
+          }
+        ],
+        "accessibility": [
+          {
+            "value": "Wheelchair access, including washrooms, reported in 2023. Confirm with the restaurant.",
+            "source": "cnt"
+          }
+        ],
+        "hours": [
+          {
+            "source": "reservations",
+            "value": "Daily lunch noon–2:45 PM, with last orders at 2:30 PM. Dinner seatings begin at 6:45 or 7 PM, then at 9:45 PM. Final orders by 10:30 PM.",
+            "intervals": [
+              [
+                0,
+                "12:00",
+                "14:45"
+              ],
+              [
+                0,
+                "18:45",
+                "21:00"
+              ],
+              [
+                0,
+                "21:45",
+                "00:00"
+              ],
+              [
+                1,
+                "12:00",
+                "14:45"
+              ],
+              [
+                1,
+                "18:45",
+                "21:00"
+              ],
+              [
+                1,
+                "21:45",
+                "00:00"
+              ],
+              [
+                2,
+                "12:00",
+                "14:45"
+              ],
+              [
+                2,
+                "18:45",
+                "21:00"
+              ],
+              [
+                2,
+                "21:45",
+                "00:00"
+              ],
+              [
+                3,
+                "12:00",
+                "14:45"
+              ],
+              [
+                3,
+                "18:45",
+                "21:00"
+              ],
+              [
+                3,
+                "21:45",
+                "00:00"
+              ],
+              [
+                4,
+                "12:00",
+                "14:45"
+              ],
+              [
+                4,
+                "18:45",
+                "21:00"
+              ],
+              [
+                4,
+                "21:45",
+                "00:00"
+              ],
+              [
+                5,
+                "12:00",
+                "14:45"
+              ],
+              [
+                5,
+                "18:45",
+                "21:00"
+              ],
+              [
+                5,
+                "21:45",
+                "00:00"
+              ],
+              [
+                6,
+                "12:00",
+                "14:45"
+              ],
+              [
+                6,
+                "18:45",
+                "21:00"
+              ],
+              [
+                6,
+                "21:45",
+                "00:00"
+              ]
+            ]
+          }
+        ]
+      },
+      "diets": {
+        "vegetarian": "official",
+        "vegan": "official",
+        "jain": "official",
+        "gluten_free": "official"
+      },
+      "branch_opened": {
+        "year": 2023,
+        "source": "cnt"
+      },
+      "brand_founded": {
+        "year": 2009,
+        "source": "brand"
+      },
+      "menu": [
+        {
+          "name": "Burrata chaat",
+          "description": "Burrata served with a crisp lotus-root papdi and mustard-tomato jam.",
+          "source": "official",
+          "house_specialty": false,
+          "diets": []
+        },
+        {
+          "name": "Ghee-roast soya boti",
+          "description": "Ghee-roasted soya boti served with a thin roomali roti pancake.",
+          "source": "official",
+          "house_specialty": true,
+          "diets": []
+        },
+        {
+          "name": "Daulat ki chaat",
+          "description": "The house version is served with rose-petal brittle and roasted almond.",
+          "source": "official",
+          "house_specialty": true,
+          "diets": []
+        },
+        {
+          "name": "Meetha achaar pork ribs",
+          "description": "Pork ribs with a sweet pickle glaze and green apple.",
+          "source": "official",
+          "house_specialty": true,
+          "diets": []
+        },
+        {
+          "name": "Dal Moradabadi",
+          "description": "Lentils from Moradabad served with buknu masala.",
+          "source": "menu",
+          "diets": [
+            "vegetarian"
+          ]
+        }
+      ],
+      "experiences": [
+        {
+          "source": "cnt",
+          "observations": [
+            {
+              "topic": "food",
+              "theme": "Burrata chaat",
+              "text": "The opening review highlights burrata with lotus-root papdi and mustard-tomato jam.",
+              "positive": true,
+              "dish": "Burrata chaat"
+            },
+            {
+              "topic": "ambience",
+              "theme": "Art Deco dining room",
+              "text": "The review describes a dining room reached through a jazz-filled entrance and a marble arch.",
+              "positive": true,
+              "dish": null
+            },
+            {
+              "topic": "food",
+              "theme": "Dal Moradabadi",
+              "text": "The opening review highlights the crispy lentils and buknu spice.",
+              "positive": true,
+              "dish": "Dal Moradabadi"
+            }
+          ]
+        },
+        {
+          "source": "50best",
+          "observations": [
+            {
+              "topic": "food",
+              "theme": "Burrata chaat",
+              "text": "The guide highlights the contrast between the burrata chaat and the menu’s more familiar regional flavors.",
+              "positive": true,
+              "dish": "Burrata chaat"
+            }
+          ]
+        },
+        {
+          "source": "open",
+          "observations": [
+            {
+              "topic": "ambience",
+              "theme": "Art Deco dining room",
+              "text": "The columnist highlights the Art Deco setting at the cultural centre.",
+              "positive": true,
+              "dish": null
+            }
+          ]
+        }
+      ],
+      "occasion_fit": [
+        {
+          "occasion": "group",
+          "text": "The branch has two bookable private rooms for groups of up to 10 or 18.",
+          "source": "official",
+          "trade_off": false
+        },
+        {
+          "occasion": "local_cuisine",
+          "text": "The restaurant uses modern techniques to present dishes drawn from several Indian regions.",
+          "source": "official",
+          "trade_off": false
+        },
+        {
+          "occasion": "family",
+          "text": "The restaurant admits children aged 10 and above.",
+          "source": "reservations",
+          "trade_off": true
+        },
+        {
+          "occasion": "quick_lunch",
+          "text": "The venue is reservation-driven and serves lunch in a fixed window.",
+          "source": "reservations",
+          "trade_off": true
+        }
+      ],
+      "price_for_two": {
+        "low_inr": 8000,
+        "high_inr": 8000,
+        "basis": "Two vegetarian lite tasting menus, before taxes and drinks.",
+        "source": "menu",
+        "dishes": [
+          "Dal Moradabadi"
+        ],
+        "diets": [
+          "vegetarian"
+        ]
+      }
+    },
+    {
+      "id": "bukhara-itc-maurya",
+      "name": "Bukhara",
+      "city": "New Delhi",
+      "identity_source": "official",
+      "sources": {
+        "official": {
+          "name": "ITC Hotels Bukhara at ITC Maurya",
+          "url": "https://www.itchotels.com/in/en/dining/bukhara",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "hotel": {
+          "name": "ITC Maurya location and contact",
+          "url": "https://www.itchotels.com/in/en/itcmaurya-new-delhi",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "menu": {
+          "name": "ITC Maurya restaurant and menu guide",
+          "url": "https://www.itchotels.com/content/dam/itchotels/in/umbrella/itc/hotels/itcmaurya-new-delhi/documents/ITC-Maurya-Hotel-Info.pdf",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "history": {
+          "name": "ITC Hotels on Bukhara’s founding",
+          "url": "https://www.itchotels.com/content/itchotels/language-masters/en/dining/bukhara",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "cnt": {
+          "name": "Condé Nast Traveller Delhi restaurant coverage",
+          "url": "https://www.cntraveller.in/story/the-best-restaurants-in-delhi-ncr-2025-top-restaurant-awards/",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "published_on": "2025-09-30",
+          "independent_group": "Condé Nast Traveller India"
+        }
+      },
+      "facts": {
+        "locality": [
+          {
+            "value": "Diplomatic Enclave, New Delhi",
+            "source": "hotel"
+          }
+        ],
+        "landmark": [
+          {
+            "value": "ITC Maurya hotel",
+            "source": "hotel"
+          }
+        ],
+        "address": [
+          {
+            "value": "ITC Maurya, Diplomatic Enclave, Sardar Patel Marg, New Delhi 110021",
+            "source": "hotel"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+91 11 2611 2233 (hotel)",
+            "source": "hotel"
+          }
+        ],
+        "reservation": [
+          {
+            "value": "Table reservations are available via ITC Hotels.",
+            "source": "official"
+          }
+        ],
+        "cuisine": [
+          {
+            "value": "North-West Frontier Indian",
+            "source": "official"
+          }
+        ],
+        "hours": [
+          {
+            "source": "official",
+            "value": "Lunch 12:30–2:45 PM. Dinner 7–11:45 PM.",
+            "intervals": [
+              [
+                0,
+                "12:30",
+                "14:45"
+              ],
+              [
+                0,
+                "19:00",
+                "23:45"
+              ],
+              [
+                1,
+                "12:30",
+                "14:45"
+              ],
+              [
+                1,
+                "19:00",
+                "23:45"
+              ],
+              [
+                2,
+                "12:30",
+                "14:45"
+              ],
+              [
+                2,
+                "19:00",
+                "23:45"
+              ],
+              [
+                3,
+                "12:30",
+                "14:45"
+              ],
+              [
+                3,
+                "19:00",
+                "23:45"
+              ],
+              [
+                4,
+                "12:30",
+                "14:45"
+              ],
+              [
+                4,
+                "19:00",
+                "23:45"
+              ],
+              [
+                5,
+                "12:30",
+                "14:45"
+              ],
+              [
+                5,
+                "19:00",
+                "23:45"
+              ],
+              [
+                6,
+                "12:30",
+                "14:45"
+              ],
+              [
+                6,
+                "19:00",
+                "23:45"
+              ]
+            ]
+          }
+        ]
+      },
+      "branch_opened": {
+        "year": 1978,
+        "source": "history"
+      },
+      "menu": [
+        {
+          "name": "Dal Bukhara",
+          "description": "Black lentils slow-cooked for a creamy, smoky result.",
+          "source": "menu",
+          "house_specialty": true,
+          "diets": []
+        },
+        {
+          "name": "Sikandri Raan",
+          "description": "The restaurant lists this lamb preparation among its specialties.",
+          "source": "menu",
+          "house_specialty": true,
+          "diets": []
+        }
+      ],
+      "experiences": [
+        {
+          "source": "cnt",
+          "observations": [
+            {
+              "topic": "food",
+              "theme": "Dal Bukhara",
+              "text": "The article points to the dish’s slow-cooked lentils and smoky, buttery texture.",
+              "positive": true,
+              "dish": "Dal Bukhara"
+            },
+            {
+              "topic": "consistency",
+              "theme": "Long-running core menu",
+              "text": "The publication notes that the restaurant has kept its North-West Frontier menu and presentation for decades.",
+              "positive": true,
+              "dish": null
+            }
+          ]
+        }
+      ],
+      "occasion_fit": [
+        {
+          "occasion": "local_cuisine",
+          "text": "The kitchen focuses on North-West Frontier dishes and cooking in a clay tandoor.",
+          "source": "menu",
+          "trade_off": false
+        }
+      ],
+      "google_place_id": "ChIJodgF9j8dDTkRPbnohH9HcZo"
+    },
+    {
+      "id": "san-gimignano-the-imperial",
+      "name": "San Gimignano",
+      "city": "New Delhi",
+      "identity_source": "official",
+      "google_place_id": "ChIJ_YXtczX9DDkRn9wtrR7TKh0",
+      "sources": {
+        "official": {
+          "name": "The Imperial restaurant and reservations page",
+          "url": "https://www.theimperialindia.com/restaurants-and-bars/san-gimignano",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "menu": {
+          "name": "San Gimignano official menu, page 3",
+          "url": "https://www.theimperialindia.com/pdf/san-gimignano-menu.pdf#page=3",
+          "kind": "official",
+          "checked_on": "2026-11-27"
+        },
+        "coverage": {
+          "name": "The New Indian Express coverage of San Gimignano",
+          "url": "https://www.newindianexpress.com/states/delhi/2026/Feb/06/dd%7D%7D-151",
+          "kind": "publication",
+          "checked_on": "2026-11-27",
+          "published_on": "2026-02-06"
+        }
+      },
+      "facts": {
+        "locality": [{"value": "Janpath, New Delhi", "source": "official"}],
+        "landmark": [{"value": "The Imperial hotel", "source": "official"}],
+        "address": [{"value": "The Imperial, Janpath, New Delhi 110001", "source": "official"}],
+        "phone": [{"value": "+91 11 4111 6608", "source": "official"}],
+        "reservation": [{"value": "Contact sangimignano@theimperialindia.com for reservations.", "source": "official"}],
+        "hours": [{"value": "Lunch 12:30–2:45 PM. Dinner 7:00–11:45 PM.", "source": "official"}],
+        "cuisine": [{"value": "Italian", "source": "official"}],
+        "seating": [{"value": "Limited seating, with a pergola terrace that opens seasonally.", "source": "official"}]
+      },
+      "price_for_two": {
+        "low_inr": 2700,
+        "high_inr": 2700,
+        "basis": "Two Spaghetti Primavera orders at INR 1,350 each, before taxes, sides and drinks.",
+        "source": "menu",
+        "dishes": ["Spaghetti Primavera (pasta)"],
+        "diets": ["vegetarian"]
+      },
+      "diets": {"vegetarian": "menu"},
+      "menu": [
+        {
+          "name": "Spaghetti Primavera (pasta)",
+          "description": "Spaghetti with seasonal vegetables in a roasted pepper and tomato sauce.",
+          "source": "menu",
+          "diets": ["vegetarian"]
+        },
+        {
+          "name": "Tagliatelle al tartufo (pasta)",
+          "description": "Tagliatelle with black truffle and Parmesan.",
+          "source": "menu",
+          "house_specialty": true,
+          "diets": ["vegetarian"]
+        }
+      ],
+      "experiences": [
+        {
+          "source": "coverage",
+          "observations": [{
+            "topic": "food",
+            "theme": "Handmade pasta and seasonal dishes",
+            "text": "The publication highlights handmade pasta and the restaurant’s seasonal lunch menu.",
+            "positive": true
+          }]
+        }
+      ],
+      "occasion_fit": [{
+        "occasion": "group",
+        "text": "Seating is limited. Check table availability in advance.",
+        "source": "official",
+        "trade_off": true
+      }]
+    }
+  ]
+}
